@@ -1,0 +1,35 @@
+{
+  "title": "t5_moreno",
+  "date": "26/08/25",
+  "description": {},
+  "license": {
+    "es": "Esta obra está bajo una licencia de Creative Commons <a href=\"https://creativecommons.org/licenses/by-nc-sa/4.0\">BY-NC-SA<\/a>"
+  },
+  "meta_langs": [
+    "es"
+  ],
+  "mainFile": "t5_moreno.jclic",
+  "cover": "project-cover.jpg",
+  "thumbnail": "project-thumb.jpg",
+  "activities": 1,
+  "mediaFiles": 11,
+  "totalSize": 120799,
+  "files": [
+    "favicon.ico",
+    "icon-192.png",
+    "icon-72.png",
+    "imsmanifest.xml",
+    "index.html",
+    "pngegg.png",
+    "pngegg__1_.png",
+    "pngegg__2_.png",
+    "pngegg__3_.png",
+    "pngegg__4_.png",
+    "pngegg__5_.png",
+    "project-cover.jpg",
+    "project-thumb.jpg",
+    "project.json",
+    "t5_moreno.jclic",
+    "t5_moreno.jclic.js"
+  ]
+}
